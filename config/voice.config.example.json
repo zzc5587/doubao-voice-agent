@@ -1,0 +1,12 @@
+{
+  "voice_name": "我的专属音色",
+  "tool_name": "audio_to_audio_plus",
+  "reference_audio_path": "/absolute/path/to/your_reference_voice.wav",
+  "reference_url": "",
+  "desktop_app_name": "DoubaoWork",
+  "speaking_style": "自然口语解释风格：像真实的人在清晰拆解问题，冷静克制、节奏利落，各段保持统一声线与音量。",
+  "pronunciation_notes": "如有英文缩写、数字或专名易错读音，可在此补充发音提示（仅作提示，不朗读）。",
+  "no_bgm": true,
+  "min_wav_bytes": 15000,
+  "max_rms_spread_db": 2.5
+}

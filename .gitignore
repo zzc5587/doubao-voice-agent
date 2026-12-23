@@ -1,0 +1,20 @@
+# Local private configuration (never commit personal voice paths or CDN URLs)
+config/voice.config.json
+*.local.json
+
+# Generated jobs and audio artifacts
+jobs/
+output/
+*.wav
+*.mp3
+*.m4a
+*.flac
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
